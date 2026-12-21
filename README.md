@@ -8,6 +8,8 @@
 
 [How it works](#how-it-works) | [Limitations](#limitations)
 
+**Verified on Godot 4.7.2 stable (.NET build), Forward+.** Other patch versions have not been verified for this listing.
+
 This experimental add-on uses the latest camera pose to reproject the last fully rendered perspective view. An optional cropped render refreshes one moving subject and the scenery revealed behind it. The HUD is drawn separately.
 
 | Output cadence | Full world renders | Intermediate output |
