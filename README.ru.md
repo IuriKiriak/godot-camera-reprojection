@@ -1,8 +1,10 @@
 # Camera Reprojection для Godot
 
+[English (EN)](README.md) | **Русский (RU)**
+
 **Плавнее движение камеры между полными отрисовками мира.**
 
-[English](README.md) · [Лицензия MIT](LICENSE)
+[Лицензия MIT](LICENSE)
 
 Экспериментальный аддон берёт последний отрисованный кадр и перестраивает картинку под текущее положение камеры. Если назначить цель, аддон отдельно перерисует небольшую область вокруг движущегося персонажа, включая открывшийся за ним фон. Интерфейс остаётся поверх изображения.
 
@@ -26,3 +28,5 @@
 
 - Valve: [репроекция Steam Frame](https://partner.steamgames.com/doc/steamhardware/steamframe/reprojection) и [настройки частоты VR-приложений](https://partner.steamgames.com/doc/steamhardware/steamframe/vrpreferences).
 - Godot: [SubViewport](https://docs.godotengine.org/en/4.7/classes/class_subviewport.html) и [CompositorEffect](https://docs.godotengine.org/en/4.7/classes/class_compositoreffect.html).
+
+Если аддон пригодился, [поставь звёздочку на GitHub](https://github.com/IuriKiriak/godot-camera-reprojection/stargazers).

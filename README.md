@@ -1,10 +1,12 @@
 # Camera Reprojection for Godot
 
+**English (EN)** | [Русский (RU)](README.ru.md)
+
 **Smoother camera motion between full 3D renders.**
 
 ![Godot 4.7](https://img.shields.io/badge/Godot-4.7-478CBF?logo=godotengine&logoColor=white) ![Renderer: Forward+](https://img.shields.io/badge/Renderer-Forward%2B-6750A4) [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f)](LICENSE)
 
-[Русская документация](README.ru.md) · [How it works](#how-it-works) · [Limitations](#limitations)
+[How it works](#how-it-works) | [Limitations](#limitations)
 
 This experimental add-on uses the latest camera pose to reproject the last fully rendered perspective view. An optional cropped render refreshes one moving subject and the scenery revealed behind it. The HUD is drawn separately.
 
@@ -53,6 +55,8 @@ This project is **based on the reprojection approach described by Valve for Stea
 - Godot: [SubViewport](https://docs.godotengine.org/en/4.7/classes/class_subviewport.html) · [CompositorEffect](https://docs.godotengine.org/en/4.7/classes/class_compositoreffect.html) · [Depth and reverse Z](https://docs.godotengine.org/en/4.7/tutorials/shaders/advanced_postprocessing.html)
 
 ## Contributing
+
+If the add-on helps your project, consider [giving it a star on GitHub](https://github.com/IuriKiriak/godot-camera-reprojection/stargazers).
 
 For rendering bugs, include the Godot version, graphics API, GPU, resolution, and a small reproducible scene if possible. Report whether the issue happens in native mode, and with the focus pass disabled.
 
